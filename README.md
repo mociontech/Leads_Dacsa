@@ -33,9 +33,9 @@ Los dos formularios envían los datos a un Google Apps Script que:
 
 1. Guarda cada lead como fila nueva en un Google Sheets (pestaña **Leads**). Se descarga como Excel en
    *Archivo → Descargar → Microsoft Excel (.xlsx)*.
-2. Envía un correo de aviso con los datos del lead. **En pruebas va a marco.flores@mocion.mx**; antes de
-   publicar, cambiar `NOTIFY_TO` en `Code.gs` a **viridiana.nieto@masp.mx** (y crear nueva versión de la implementación)
-   (el "Responder" del correo va directo al email del prospecto).
+2. Envía un correo de aviso con los datos del lead a **viridiana.nieto@masp.mx** (`NOTIFY_TO` en `Code.gs`;
+   si se cambia, hay que crear nueva versión de la implementación). El "Responder" del correo va directo
+   al email del prospecto.
 
 Campos guardados: fecha, nombre, apellidos, email, teléfono, empresa, servicio de interés,
 aceptación del aviso de privacidad, formulario de origen (Home/Contacto) y URL.
