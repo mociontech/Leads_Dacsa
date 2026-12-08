@@ -13,8 +13,8 @@
 // ===================== CONFIGURACIÓN =====================
 const CONFIG = {
   // Correo(s) que reciben cada lead. Separar varios con coma.
-  // PRUEBAS: marco.flores@mocion.mx. Al publicar, cambiar a "viridiana.nieto@masp.mx".
-  NOTIFY_TO: "marco.flores@mocion.mx",
+  // Destinatario final de los avisos de nuevos leads.
+  NOTIFY_TO: "viridiana.nieto@masp.mx",
   // Nombre de la pestaña donde se guardan los leads.
   SHEET_NAME: "Leads",
   // Asunto del correo.
