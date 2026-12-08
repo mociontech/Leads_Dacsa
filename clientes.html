@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Clientes | DACSA</title>
+  <meta name="description" content="Construimos relaciones que generan valor. Conoce a las marcas que confían en DACSA.">
+  <meta name="theme-color" content="#0b2459">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Clientes | DACSA">
+  <meta property="og:description" content="Construimos relaciones que generan valor. Conoce a las marcas que confían en DACSA.">
+  <meta property="og:image" content="assets/img/hero-home.jpg">
+  <link rel="icon" type="image/png" href="assets/img/icono-check.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@600;700&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body class="page-clientes">
+  <header class="site-header">
+    <div class="container">
+      <a class="site-header__logo" href="index.html" aria-label="DACSA, ir al inicio">
+        <img src="assets/img/logo-dacsa.png" alt="DACSA" width="144" height="36">
+      </a>
+      <button class="nav-toggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      <nav class="main-nav" id="main-nav" aria-label="Principal">
+        <button class="nav-close" type="button" aria-label="Cerrar menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        <img class="main-nav__logo" src="assets/img/logo-dacsa-blanco.png" alt="" hidden>
+        <ul>
+          <li><a href="quienes-somos.html">Quiénes somos</a></li>
+          <li><a href="servicios.html">Servicios</a></li>
+          <li><a href="clientes.html" aria-current="page">Clientes</a></li>
+          <li><a href="contacto.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+  <section class="hero" style="background-image:url('assets/img/hero-clientes.jpg')">
+    <div class="container">
+      <div class="hero__content">
+        <h1>Construimos<br><span class="accent">relaciones</span></h1>
+        <p class="hero__sub">que generan <span class="accent">valor</span></p>
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="logos-band" aria-label="Marcas que confían en nosotros">
+    <ul class="logos">
+      <li><img src="assets/img/logo-afore-azteca.png" alt="Afore Azteca" width="476" height="188" loading="lazy"></li>
+      <li><img src="assets/img/logo-salinas-rocha.png" alt="Salinas & Rocha" width="225" height="133" loading="lazy"></li>
+      <li><img src="assets/img/logo-banco-azteca.png" alt="Banco Azteca" width="300" height="125" loading="lazy"></li>
+      <li><img src="assets/img/logo-elektra.png" alt="Elektra" width="247" height="50" loading="lazy"></li>
+    </ul>
+    <p class="tab-label">Impulsando el crecimiento<br>de grandes marcas</p>
+  </section>
+
+  <section class="trust">
+    <div class="container">
+      <p class="eyebrow">La confianza de nuestros clientes</p>
+      <h2 class="title">Es el mejor indicador de la calidad<br class="br-desk"> de nuestro trabajo</h2>
+      <p>Trabajamos de la mano con marcas y organizaciones que buscan un socio estratégico para optimizar sus<br class="br-desk"> operaciones comerciales.<br class="br-mob"> Cada proyecto representa una oportunidad de para crear soluciones eficientes,<br class="br-desk"> fortalecer la ejecución en el punto de venta y contribuir al crecimiento sostenible de nuestros clientes.</p>
+    </div>
+  </section>
+
+  <section class="testimonials" aria-labelledby="testi-title">
+    <div class="container">
+      <div class="section-heading">
+        <p class="eyebrow">Nuestros</p>
+        <h2 id="testi-title">Clientes</h2>
+      </div>
+      <div data-carousel>
+        <div class="testimonials__carousel">
+          <button class="arrow-btn arrow-btn--lg" type="button" data-prev aria-label="Testimonio anterior"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M7 1L2 5l5 4z"/></svg></button>
+          <div aria-live="polite">
+            <!-- Para agregar más testimonios, duplica este <figure> (quita "is-active" en las copias). -->
+            <figure class="testimonial is-active" data-slide>
+              <img class="testimonial__brand" src="assets/img/logo-banco-azteca.png" alt="Banco Azteca" width="300" height="125" loading="lazy">
+              <blockquote>“Su experiencia en la promoción de servicios financieros y la atención<br class="br-desk"> al cliente nos permitió incrementar la colocación de nuestros<br class="br-desk"> productos y mejorar la experiencia de nuestros usuarios. Son un socio<br class="br-desk"> confiable y orientado a resultados.”</blockquote>
+              <figcaption>Carlos Hernández - Gerente de<br class="br-desk"> Desarrollo Comercial Banco Azteca</figcaption>
+            </figure>
+          </div>
+          <button class="arrow-btn arrow-btn--lg" type="button" data-next aria-label="Siguiente testimonio"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M3 1l5 4-5 4z"/></svg></button>
+        </div>
+        <div class="dots" data-dots></div>
+      </div>
+    </div>
+  </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a class="site-footer__logo" href="index.html"><img src="assets/img/logo-dacsa.png" alt="DACSA" width="128" height="32"></a>
+          <p>Somos Una Empresa Especializada<br>En Servicios De Promotoría.</p>
+        </div>
+        <nav class="site-footer__nav" aria-label="Pie de página">
+          <ul>
+            <li><a href="quienes-somos.html">Quienes somos</a></li>
+            <li><a href="servicios.html">Servicios</a></li>
+            <li><a href="clientes.html">Clientes</a></li>
+            <li><a href="contacto.html">Contacto</a></li>
+          </ul>
+        </nav>
+        <div class="site-footer__contact">
+          <h3>Contacto</h3>
+          <div class="contact-item">
+            <span class="contact-item__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1A17 17 0 0 1 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.3 0 .7-.2 1z"/></svg></span>
+            <span><a href="tel:+525619882839">56 19 88 28 39</a></span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-item__icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5.3 7 13 7 13s7-7.7 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+            <span>Av. F.C. de Río Frío 419 AB<br>Col. Cuchilla del Moral,<br>C.P. 09310 Del Iztapalapa,<br>CDMX</span>
+          </div>
+        </div>
+      </div>
+      <p class="site-footer__legal">© <span data-year>2026</span> DACSA. Todos los derechos reservados. <a href="aviso-de-privacidad.html">Aviso de privacidad de datos.</a></p>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+# Sitio estático: se publica la raíz del repositorio tal cual, sin build.
+[build]
+  publish = "."
+
+# El código de Apps Script es solo referencia; no se sirve en el sitio.
+[[redirects]]
+  from = "/apps-script/*"
+  to = "/index.html"
+  status = 404
+  force = true
