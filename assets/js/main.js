@@ -269,7 +269,6 @@ const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbxk7AjyNrrsu3sXUF
     };
     const hero = document.querySelector(".hero");
     const heroImg = hero && addBg(hero);
-    const heroTxt = hero && hero.querySelector(".hero__content");
     document.querySelectorAll(".kpis, .services-band, .benefits, .why, .testimonials").forEach((s) => {
       items.push({ el: addBg(s), ref: s, amp: -55, prop: "transform" });
     });
@@ -307,7 +306,6 @@ const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbxk7AjyNrrsu3sXUF
         const h = hero.offsetHeight;
         const y = Math.min(Math.max(window.scrollY, 0), h);
         heroImg.style.transform = "translate3d(0," + (y * 0.3).toFixed(1) + "px,0)";
-        if (heroTxt) heroTxt.style.translate = "0 " + (y * 0.16).toFixed(1) + "px";
       }
       items.forEach((it) => {
         const r = it.ref.getBoundingClientRect();
