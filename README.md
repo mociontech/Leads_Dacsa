@@ -80,7 +80,6 @@ Marcados en el código con el comentario `PENDIENTE`:
 | Dónde | Qué falta |
 |---|---|
 | Imágenes para móvil | Versiones de las fotos para celular (en proceso). Las de escritorio ya están en alta. Las tarjetas de servicio y Misión/Visión vienen del tamaño de tarjeta (~230–400 px). |
-| `quienes-somos.html` | Bloque "VIDEO O IMAGEN": definir el video (YouTube/MP4) o la imagen. |
 | `quienes-somos.html` | Carrusel de Tecnología: el diseño solo muestra "App para supervisores"; los otros dos textos son provisionales. |
 | `clientes.html` | Más testimonios, si los hay (el carrusel ya los soporta). |
 
