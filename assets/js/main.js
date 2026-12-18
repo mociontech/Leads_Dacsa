@@ -36,6 +36,11 @@ const FORM_ENDPOINT = "https://script.google.com/macros/s/AKfycbxk7AjyNrrsu3sXUF
     const slides = Array.from(root.querySelectorAll("[data-slide]"));
     const dotsWrap = root.querySelector("[data-dots]");
     if (slides.length === 0) return;
+    if (slides.length === 1) {
+      // Un solo elemento: sin puntos ni flechas.
+      root.querySelectorAll("[data-dots], [data-prev], [data-next]").forEach((el) => { el.hidden = true; });
+      return;
+    }
     let index = Math.max(0, slides.findIndex((s) => s.classList.contains("is-active")));
 
     const dots = slides.map((_, i) => {

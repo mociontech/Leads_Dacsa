@@ -73,15 +73,9 @@ Para cambiar o agregar destinatarios del correo, editar `NOTIFY_TO` al inicio de
 - Campo oculto anti-spam (honeypot) que descarta envíos de bots.
 - Protección contra fórmulas inyectadas en el Sheets.
 
-## Pendientes de contenido
+## Contenido
 
-Marcados en el código con el comentario `PENDIENTE`:
-
-| Dónde | Qué falta |
-|---|---|
-| Imágenes para móvil | Versiones de las fotos para celular (en proceso). Las de escritorio ya están en alta. Las tarjetas de servicio y Misión/Visión vienen del tamaño de tarjeta (~230–400 px). |
-| `quienes-somos.html` | Carrusel de Tecnología: el diseño solo muestra "App para supervisores"; los otros dos textos son provisionales. |
-| `clientes.html` | Más testimonios, si los hay (el carrusel ya los soporta). |
+Aprobado por el cliente: los tres textos del carrusel de Tecnología y un solo testimonio en Clientes (si se agregan más, los puntos aparecen solos).
 
 ### Mapa de imágenes
 
